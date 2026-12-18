@@ -1,0 +1,11 @@
+{
+  // Static site served by Workers static assets (moved off Pages, 2026-12).
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "bigfootjs-com",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  },
+  "observability": { "enabled": true }
+}
